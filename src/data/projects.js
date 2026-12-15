@@ -51,14 +51,14 @@ export const projects = [
   },
   {
     id: 5,
-    name: 'BellaLu Tienda',
+    name: 'BellaLu Pedidos',
     tagline: 'Tienda en línea de velas artesanales',
     description:
       'Tienda web para un emprendimiento de velas decorativas. El cliente elige sus productos, llena sus datos y envía el pedido por WhatsApp para que el negocio lo confirme. En uso.',
     tech: ['HTML/CSS', 'JavaScript', 'Firestore', 'WhatsApp'],
     category: 'Proyecto independiente',
     liveUrl: 'https://bellalu.web.app',
-    githubUrl: 'https://github.com/Gustavo-Perdomo320/bellalu',
+    githubUrl: 'https://github.com/Gustavo-Perdomo320/bellalu-pedidos',
   },
   {
     id: 6,
@@ -69,7 +69,7 @@ export const projects = [
     tech: ['HTML/CSS', 'JavaScript', 'Firebase Auth', 'Firestore'],
     category: 'Proyecto independiente',
     liveUrl: 'https://bellalu-inventario.web.app',
-    githubUrl: 'https://github.com/Gustavo-Perdomo320/bellalu',
+    githubUrl: 'https://github.com/Gustavo-Perdomo320/bellalu-inventario',
   },
   // ─── Agrega más proyectos aquí ───────────────────────────────────────────
   // {
