@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowDown, Github, Linkedin, Mail } from 'lucide-react'
+import { ArrowDown, FileText, Github, Linkedin, Mail } from 'lucide-react'
 
 const fadeUp = (delay = 0) => ({
   initial: { opacity: 0, y: 24 },
@@ -72,6 +72,15 @@ export default function Hero() {
             className="w-full sm:w-auto px-8 py-3.5 border border-zinc-700 hover:border-zinc-500 text-zinc-300 hover:text-zinc-100 font-medium rounded-xl transition-all duration-200"
           >
             Contactar
+          </a>
+          <a
+            href="/Hoja-de-vida-Gustavo-Perdomo.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 border border-zinc-700 hover:border-zinc-500 text-zinc-300 hover:text-zinc-100 font-medium rounded-xl transition-all duration-200"
+          >
+            <FileText size={16} />
+            Hoja de vida
           </a>
         </motion.div>
 

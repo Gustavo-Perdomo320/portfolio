@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Mail, Github, Linkedin, Send } from 'lucide-react'
+import { Mail, Github, Linkedin, Send, FileText } from 'lucide-react'
 
 const GMAIL = 'https://mail.google.com/mail/?view=cm&fs=1&to=guanper123@gmail.com'
 
@@ -18,6 +18,11 @@ const socials = [
     label: 'Email',
     href: GMAIL,
     icon: Mail,
+  },
+  {
+    label: 'Hoja de vida (PDF)',
+    href: '/Hoja-de-vida-Gustavo-Perdomo.pdf',
+    icon: FileText,
   },
 ]
 
@@ -78,7 +83,7 @@ export default function Contact() {
           {/* Divisor */}
           <div className="border-t border-zinc-800 pt-8">
             <p className="text-zinc-600 text-sm mb-5">También puedes encontrarme en</p>
-            <div className="flex items-center justify-center gap-4">
+            <div className="flex flex-wrap items-center justify-center gap-4">
               {socials.map(s => (
                 <a
                   key={s.label}
