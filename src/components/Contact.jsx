@@ -20,7 +20,7 @@ const socials = [
     icon: Mail,
   },
   {
-    label: 'Hoja de vida (PDF)',
+    label: 'Hoja de vida',
     href: '/Hoja-de-vida-Gustavo-Perdomo.pdf',
     icon: FileText,
   },
