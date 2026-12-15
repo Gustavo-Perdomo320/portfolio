@@ -51,13 +51,24 @@ export const projects = [
   },
   {
     id: 5,
-    name: 'BellaLu',
+    name: 'BellaLu Tienda',
+    tagline: 'Tienda en línea de velas artesanales',
+    description:
+      'Tienda web para un emprendimiento de velas decorativas. El cliente elige sus productos, llena sus datos y envía el pedido por WhatsApp para que el negocio lo confirme. En uso.',
+    tech: ['Firebase', 'WhatsApp'],
+    category: 'Proyecto independiente',
+    liveUrl: 'https://bellalu.web.app',
+    githubUrl: null,
+  },
+  {
+    id: 6,
+    name: 'BellaLu Inventario',
     tagline: 'Sistema de inventario y caja',
     description:
-      'Sistema para controlar el inventario de productos y la contabilidad de la caja de un emprendimiento de velas decorativas. Actualmente en uso.',
-    tech: [],
+      'Sistema para controlar el inventario de productos y la contabilidad de la caja del mismo emprendimiento. En uso.',
+    tech: ['Firebase'],
     category: 'Proyecto independiente',
-    liveUrl: null,
+    liveUrl: 'https://bellalu-inventario.web.app',
     githubUrl: null,
   },
   // ─── Agrega más proyectos aquí ───────────────────────────────────────────
