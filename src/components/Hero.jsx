@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowDown, Github, Mail } from 'lucide-react'
+import { ArrowDown, Github, Linkedin, Mail } from 'lucide-react'
 
 const fadeUp = (delay = 0) => ({
   initial: { opacity: 0, y: 24 },
@@ -96,6 +96,15 @@ export default function Hero() {
             aria-label="GitHub"
           >
             <Github size={18} />
+          </a>
+          <a
+            href="https://www.linkedin.com/in/gustavo-perdomo-80b36b413/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-zinc-600 hover:text-emerald-400 transition-colors duration-200"
+            aria-label="LinkedIn"
+          >
+            <Linkedin size={18} />
           </a>
         </motion.div>
       </div>

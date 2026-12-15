@@ -11,7 +11,7 @@ const socials = [
   },
   {
     label: 'LinkedIn',
-    href: '#',   // 👈 Reemplaza con tu URL de LinkedIn
+    href: 'https://www.linkedin.com/in/gustavo-perdomo-80b36b413/',
     icon: Linkedin,
   },
   {
