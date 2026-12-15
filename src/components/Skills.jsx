@@ -9,7 +9,7 @@ const groups = [
   {
     label: 'Backend',
     color: 'blue',
-    skills: ['Python', 'Flask', 'Node.js', 'REST APIs', 'JWT', 'SQLite'],
+    skills: ['Python', 'Flask', 'Node.js', 'PHP', 'MySQL', 'SQLite', 'Firebase', 'REST APIs', 'JWT'],
   },
   {
     label: 'Mobile Android',

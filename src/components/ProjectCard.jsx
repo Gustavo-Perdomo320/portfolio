@@ -40,6 +40,7 @@ export default function ProjectCard({ project, index }) {
 
       {/* Botones */}
       <div className="flex items-center gap-3">
+        {project.liveUrl && project.liveUrl !== '#' && (
         <a
           href={project.liveUrl}
           target="_blank"
@@ -49,6 +50,7 @@ export default function ProjectCard({ project, index }) {
           <ExternalLink size={14} />
           Ver Proyecto
         </a>
+        )}
         {project.githubUrl && (
           <a
             href={project.githubUrl}

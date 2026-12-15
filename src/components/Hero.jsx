@@ -46,17 +46,15 @@ export default function Hero() {
           {...fadeUp(0.3)}
           className="text-xl md:text-2xl text-zinc-400 font-light mb-4"
         >
-          Desarrollador de Software Full Stack
+          Desarrollador de Software Junior
         </motion.p>
 
         <motion.p
           {...fadeUp(0.4)}
           className="text-zinc-500 max-w-lg mx-auto text-base mb-10 leading-relaxed"
         >
-          Especializado en{' '}
-          <span className="text-emerald-400 font-semibold">JavaScript & TypeScript</span>.
-          Construyo aplicaciones web y móviles con arquitecturas limpias,
-          código mantenible y experiencias de usuario cuidadas.
+          Tecnólogo en Desarrollo de Software y estudiante de Ingeniería de Software.
+          Construyo aplicaciones web y automatizaciones para resolver problemas reales.
         </motion.p>
 
         <motion.div

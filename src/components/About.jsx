@@ -4,23 +4,23 @@ import { GraduationCap, Code2, Layers, Zap } from 'lucide-react'
 const highlights = [
   {
     icon: GraduationCap,
-    title: 'Próxima Graduación',
-    desc: 'Tecnología en Desarrollo de Software · Universidad Surcolombiana · Julio 2026',
+    title: 'Formación',
+    desc: 'Tecnólogo en Desarrollo de Software (2026) y estudiante de Ingeniería de Software, Universidad Surcolombiana.',
   },
   {
     icon: Code2,
-    title: 'Stack Principal',
-    desc: 'JavaScript & TypeScript como núcleo, con dominio en React, Node.js y Python.',
+    title: 'Tecnologías',
+    desc: 'He trabajado con JavaScript, Python, Flask, PHP, MySQL y Firebase en mis proyectos.',
   },
   {
     icon: Layers,
-    title: 'Versatilidad',
-    desc: 'Experiencia construyendo desde APIs REST y SPAs hasta apps Android nativas con Compose.',
+    title: 'Proyectos reales',
+    desc: 'Automatizaciones y sistemas para negocios de Neiva, trabajando directamente con el cliente.',
   },
   {
     icon: Zap,
-    title: 'Adaptabilidad',
-    desc: 'Capacidad de aprender rápido cualquier tecnología que el proyecto o el equipo requiera.',
+    title: 'Aprendizaje',
+    desc: 'Aprendo rápido, trabajo bien en equipo y uso herramientas de inteligencia artificial.',
   },
 ]
 
@@ -43,11 +43,11 @@ export default function About() {
             Sobre mí
           </h2>
           <p className="text-zinc-400 text-lg leading-relaxed max-w-2xl">
-            Soy estudiante de último semestre de{' '}
-            <span className="text-zinc-200 font-medium">Tecnología en Desarrollo de Software</span>{' '}
-            en la Universidad Surcolombiana, con pasión por construir software que resuelva
-            problemas reales de forma elegante. Mi enfoque principal es el ecosistema
-            JavaScript/TypeScript, aunque me adapto con facilidad a cualquier stack.
+            Soy{' '}
+            <span className="text-zinc-200 font-medium">Tecnólogo en Desarrollo de Software</span>{' '}
+            de la Universidad Surcolombiana y estudio Ingeniería de Software en la misma
+            universidad. He desarrollado proyectos académicos y para negocios reales, y busco
+            mi primera oportunidad como desarrollador junior.
           </p>
         </motion.div>
 
