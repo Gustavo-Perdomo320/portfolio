@@ -33,7 +33,7 @@ export const projects = [
     tagline: 'Automatización de promociones por WhatsApp',
     description:
       'Proyecto independiente para un centro auditivo en Neiva. Automatiza el envío por WhatsApp de promociones temporales a los clientes de la base de datos, además de avisos de garantía, control anual y cumpleaños. Incluye la migración de la base de pacientes de Excel a una base de datos con interfaz web.',
-    tech: ['WhatsApp Business API', 'Firebase', 'Google Sheets'],
+    tech: ['React', 'Vite', 'Firebase', 'Node.js', 'SheetJS', 'WhatsApp API'],
     category: 'Automatización · En desarrollo',
     liveUrl: null,
     githubUrl: null,
@@ -44,7 +44,7 @@ export const projects = [
     tagline: 'Aplicación web para estudiantes de inclusión',
     description:
       'Proyecto académico en equipo basado en el caso del colegio CEINAR de Neiva. Administrativos, docentes y acudientes diligencian los formatos normativos de los estudiantes de inclusión y los firman digitalmente, con protección de los datos de menores.',
-    tech: ['Firebase'],
+    tech: ['HTML/CSS', 'JavaScript', 'Firebase Auth', 'Firestore'],
     category: 'Aplicación web',
     liveUrl: 'https://ceinar-registro.web.app',
     githubUrl: null,
@@ -55,7 +55,7 @@ export const projects = [
     tagline: 'Tienda en línea de velas artesanales',
     description:
       'Tienda web para un emprendimiento de velas decorativas. El cliente elige sus productos, llena sus datos y envía el pedido por WhatsApp para que el negocio lo confirme. En uso.',
-    tech: ['Firebase', 'WhatsApp'],
+    tech: ['HTML/CSS', 'JavaScript', 'Firestore', 'WhatsApp'],
     category: 'Proyecto independiente',
     liveUrl: 'https://bellalu.web.app',
     githubUrl: null,
@@ -66,7 +66,7 @@ export const projects = [
     tagline: 'Sistema de inventario y caja',
     description:
       'Sistema para controlar el inventario de productos y la contabilidad de la caja del mismo emprendimiento. En uso.',
-    tech: ['Firebase'],
+    tech: ['HTML/CSS', 'JavaScript', 'Firebase Auth', 'Firestore'],
     category: 'Proyecto independiente',
     liveUrl: 'https://bellalu-inventario.web.app',
     githubUrl: null,
