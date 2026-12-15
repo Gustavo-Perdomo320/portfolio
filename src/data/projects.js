@@ -47,7 +47,7 @@ export const projects = [
     tech: ['HTML/CSS', 'JavaScript', 'Firebase Auth', 'Firestore'],
     category: 'Aplicación web',
     liveUrl: 'https://ceinar-registro.web.app',
-    githubUrl: null,
+    githubUrl: 'https://github.com/Gustavo-Perdomo320/ceinar-inclusion',
   },
   {
     id: 5,
@@ -58,7 +58,7 @@ export const projects = [
     tech: ['HTML/CSS', 'JavaScript', 'Firestore', 'WhatsApp'],
     category: 'Proyecto independiente',
     liveUrl: 'https://bellalu.web.app',
-    githubUrl: null,
+    githubUrl: 'https://github.com/Gustavo-Perdomo320/bellalu',
   },
   {
     id: 6,
@@ -69,7 +69,7 @@ export const projects = [
     tech: ['HTML/CSS', 'JavaScript', 'Firebase Auth', 'Firestore'],
     category: 'Proyecto independiente',
     liveUrl: 'https://bellalu-inventario.web.app',
-    githubUrl: null,
+    githubUrl: 'https://github.com/Gustavo-Perdomo320/bellalu',
   },
   // ─── Agrega más proyectos aquí ───────────────────────────────────────────
   // {
