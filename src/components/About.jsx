@@ -10,7 +10,7 @@ const highlights = [
   {
     icon: Code2,
     title: 'Tecnologías',
-    desc: 'He trabajado con JavaScript, Python, Flask, PHP, MySQL y Firebase en mis proyectos.',
+    desc: 'He trabajado con JavaScript, React, Python, Flask, PHP, MySQL y Firebase en mis proyectos.',
   },
   {
     icon: Layers,

@@ -4,22 +4,22 @@ const groups = [
   {
     label: 'Frontend',
     color: 'emerald',
-    skills: ['JavaScript', 'TypeScript', 'React', 'HTML5', 'CSS3', 'Tailwind CSS', 'Vite'],
+    skills: ['JavaScript', 'HTML5', 'CSS3', 'React', 'Tailwind CSS', 'Bootstrap', 'Vite'],
   },
   {
     label: 'Backend',
     color: 'blue',
-    skills: ['Python', 'Flask', 'Node.js', 'PHP', 'MySQL', 'SQLite', 'Firebase', 'REST APIs', 'JWT'],
+    skills: ['Python', 'Flask', 'PHP', 'Node.js', 'REST APIs', 'JWT'],
   },
   {
-    label: 'Mobile Android',
+    label: 'Bases de datos y nube',
     color: 'violet',
-    skills: ['Kotlin', 'Jetpack Compose', 'Android SDK', 'Room DB', 'Retrofit', 'MVVM'],
+    skills: ['Firebase Auth', 'Firestore', 'Firebase Hosting', 'MySQL', 'SQLite', 'Vercel'],
   },
   {
     label: 'Herramientas',
     color: 'amber',
-    skills: ['Git', 'GitHub', 'Android Studio', 'VS Code', 'Figma', 'Postman'],
+    skills: ['Git', 'GitHub', 'VS Code', 'XAMPP', 'SheetJS'],
   },
 ]
 
